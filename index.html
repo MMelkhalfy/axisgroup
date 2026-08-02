@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" id="html-root">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Axis Community</title>
+    <link rel="icon" type="image/png" href="favicon.png">
+    <!-- Fonts and Icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Background Particles -->
+    <div id="particles"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fa-solid fa-star" style="color: var(--accent);"></i> Axis <span>Community</span>
+        </div>
+        <div class="nav-links">
+            <a href="#home" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+            <a href="#rules" data-ar="القوانين" data-en="Rules">القوانين</a>
+            <a href="#groups" data-ar="الجروبات" data-en="Groups">الجروبات</a>
+            <a href="#affiliated" data-ar="المجتمعات التابعة" data-en="Affiliated">المجتمعات التابعة</a>
+            <a href="#ranks" data-ar="الرتب" data-en="Ranks">الرتب</a>
+        </div>
+        <button id="lang-switch" class="lang-btn"><i class="fa-solid fa-globe"></i> English</button>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content reveal">
+            <h1 class="glow-text">
+                <i class="fa-solid fa-star" style="color: var(--accent);"></i>
+                Axis Community
+                <i class="fa-solid fa-bahai" style="color: var(--accent);"></i>
+            </h1>
+            <p data-ar="مجتمع احترافي • إدارة منظمة • قوانين صارمة"
+                data-en="Professional Community • Organized Administration • Strict Rules">
+                مجتمع احترافي • إدارة منظمة • قوانين صارمة
+            </p>
+            <a href="#rules" class="btn">
+                <i class="fa-solid fa-gamepad"></i>
+                <span data-ar="تصفح القوانين" data-en="View Rules">تصفح القوانين</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Rules Section -->
+    <section id="rules" class="section">
+        <h2 class="section-title reveal"><i class="fa-solid fa-scroll"></i> <span data-ar="قوانين المجتمع"
+                data-en="Community Rules">قوانين المجتمع</span></h2>
+
+        <div class="container grid-2">
+            <div class="glass-card reveal">
+                <h3><i class="fa-solid fa-user-tie"></i> <span data-ar="الترشح للمحور" data-en="Axis Nomination">الترشح
+                        للمحور</span></h3>
+                <ul>
+                    <li data-ar="يسمح لأي عضو عادي بترشيح نفسه إذا انسحب أحد أفراد Axis."
+                        data-en="Any normal member can nominate themselves if an Axis member resigns.">يسمح لأي عضو عادي
+                        بترشيح نفسه إذا انسحب أحد أفراد Axis.</li>
+                    <li data-ar="يشترط موافقة أعضاء Axis الحاليين."
+                        data-en="Approval from current Axis members is required.">يشترط موافقة أعضاء Axis الحاليين.</li>
+                    <li data-ar="يشترط حصول المرشح على أعلى عدد من الأصوات."
+                        data-en="The candidate must secure the highest number of votes.">يشترط حصول المرشح على أعلى عدد
+                        من الأصوات.</li>
+                </ul>
+            </div>
+
+            <div class="glass-card reveal">
+                <h3><i class="fa-solid fa-gavel"></i> <span data-ar="القوانين العامة" data-en="General Rules">القوانين
+                        العامة</span></h3>
+                <ul>
+                    <li data-ar="لكل جروب رئيسي قوانينه الخاصة." data-en="Each main group has its own specific rules.">
+                        لكل جروب رئيسي قوانينه الخاصة.</li>
+                    <li data-ar="يُمنع منعاً باتاً دخول جروب Axis لغير الأعضاء."
+                        data-en="Non-members are strictly forbidden from entering the Axis group.">يُمنع منعاً باتاً
+                        دخول جروب Axis لغير الأعضاء.</li>
+                    <li data-ar="للمشرفين حق وضع القوانين بجروباتهم."
+                        data-en="Admins have the right to set rules in their groups.">للمشرفين حق وضع القوانين
+                        بجروباتهم.</li>
+                    <li data-ar="يمنع السب والإساءة إجبارياً في كل مكان."
+                        data-en="Insults and toxicity are strictly forbidden everywhere.">يمنع السب والإساءة إجبارياً في
+                        كل مكان.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Groups Section -->
+    <section id="groups" class="section">
+        <h2 class="section-title reveal"><i class="fa-solid fa-users-rectangle"></i> <span data-ar="نظام الجروبات"
+                data-en="Groups System">نظام الجروبات</span></h2>
+
+        <div class="container">
+            <div class="glass-card reveal">
+                <h3 data-ar="شروط إنشاء جروب فرعي:" data-en="Conditions for creating a subgroup:">شروط إنشاء جروب فرعي:
+                </h3>
+                <div class="tags">
+                    <span class="tag"><i class="fa-solid fa-robot"></i> بوت (Bot)</span>
+                    <span class="tag"><i class="fa-solid fa-server"></i> سيرفر (Server)</span>
+                    <span class="tag"><i class="fa-solid fa-headset"></i> لعبة غير ماين كرافت</span>
+                </div>
+                <ul class="margin-top-20">
+                    <li data-ar="يمنع إنشاء جروبات مخصصة للدردشة فقط."
+                        data-en="Creating groups solely for chatting is prohibited.">يمنع إنشاء جروبات مخصصة للدردشة
+                        فقط.</li>
+                    <li data-ar="يجب إضافة رمز ✴️ لاسم الجروب."
+                        data-en="The symbol ✴️ must be added to the group name.">يجب إضافة رمز ✴️ لاسم الجروب.</li>
+                    <li data-ar="الإشراف محصور لأعضاء Axis أو Admin فقط."
+                        data-en="Administration is limited to Axis or Admin members only.">الإشراف محصور لأعضاء Axis أو
+                        Admin فقط.</li>
+                    <li data-ar="الحد الأقصى المسموح به هو 7 جروبات." data-en="The maximum allowed number is 7 groups.">
+                        الحد الأقصى المسموح به هو 7 جروبات.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Affiliated Communities Section -->
+    <section id="affiliated" class="section">
+        <h2 class="section-title reveal"><i class="fa-solid fa-link"></i> <span data-ar="المجتمعات التابعة"
+                data-en="Affiliated Communities">المجتمعات التابعة</span></h2>
+
+        <div class="container grid-2">
+            <a href="https://chat.whatsapp.com/LjGyXuIwIyRKt3Q3OXa1EP" target="_blank"
+                class="glass-card whatsapp-card reveal">
+                <i class="fa-brands fa-whatsapp"></i>
+                <h3 data-ar="مملكة فاير كرافت" data-en="Fire Craft Kingdom">مملكة فاير كرافت</h3>
+                <span data-ar="انقر للانضمام" data-en="Click to Join">انقر للانضمام</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Rank Hierarchy Section -->
+    <section id="ranks" class="section">
+        <h2 class="section-title reveal"><i class="fa-solid fa-medal"></i> <span data-ar="الهيكل الإداري"
+                data-en="Rank Hierarchy">الهيكل الإداري</span></h2>
+
+        <div class="hierarchy reveal">
+            <div class="rank-box owner">
+                <i class="fa-solid fa-crown"></i> <span>AxisOwner</span>
+            </div>
+            <div class="line"></div>
+            <div class="rank-box axis">
+                <i class="fa-solid fa-star"></i> <span>Axis</span>
+            </div>
+            <div class="line"></div>
+            <div class="rank-box admin">
+                <i class="fa-solid fa-shield-halved"></i> <span>Admin</span>
+            </div>
+            <div class="line"></div>
+            <div class="rank-box member">
+                <i class="fa-solid fa-user"></i> <span>Member</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container reveal">
+            <h3>🎮 ✴️ Axis Community Forever ✴️ 🎮</h3>
+            <p data-ar="جميع الحقوق محفوظة © 2026" data-en="All rights reserved © 2026">جميع الحقوق محفوظة © 2026</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="app.js"></script>
+</body>
+
+</html>
